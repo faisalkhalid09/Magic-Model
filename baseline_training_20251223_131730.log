@@ -1,0 +1,8 @@
+Baseline Training Started: 2025-12-23 13:17:30.747474
+Command: C:\Users\faisa\miniconda3\python.exe magic_trainer.py --run-training --magic_cfg magic_config.yaml --run_cfg baseline_train_config.json
+============================================================
+
+Traceback (most recent call last):
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 29, in <module>
+    import joblib
+ModuleNotFoundError: No module named 'joblib'

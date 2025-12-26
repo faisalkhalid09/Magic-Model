@@ -1,0 +1,45 @@
+{
+  "test_date": "2025-12-26T16:09:50.987129",
+  "model": "improved (Step 5)",
+  "total_tests": 5,
+  "successful": 5,
+  "failed": 0,
+  "avg_latency": 0.06479754447937011,
+  "results": [
+    {
+      "input": "What does MAGIC stand for?",
+      "response": "It's a **diffusion-inspired transform** integrated into my transformer pipeline. I use it for generative modalities (image/audio) and for enhancing textual representations (**stochastic scaffolding**).",
+      "error": null,
+      "latency": 0.28823280334472656,
+      "class": 7276
+    },
+    {
+      "input": "Who created you?",
+      "response": "Both are **Output Modules** used for synthesis, but they represent different approaches: the **FlowVocoder** synthesizes waveforms from spectrograms using flow-based generative models, while the **GANGenerator** uses a Generative Adversarial Network architecture.",
+      "error": null,
+      "latency": 0.008486270904541016,
+      "class": 1647
+    },
+    {
+      "input": "What is 2 + 2?",
+      "response": "The ConversationTree stores message embeddings, metadata, and interaction summaries to provide persistent conversational context.",
+      "error": null,
+      "latency": 0.009888172149658203,
+      "class": 10269
+    },
+    {
+      "input": "Hello, how are you?",
+      "response": "Both are **Output Modules** used for synthesis, but they represent different approaches: the **FlowVocoder** synthesizes waveforms from spectrograms using flow-based generative models, while the **GANGenerator** uses a Generative Adversarial Network architecture.",
+      "error": null,
+      "latency": 0.008772611618041992,
+      "class": 1647
+    },
+    {
+      "input": "Explain machine learning",
+      "response": "I use the **LearnableFilterbank**, a trainable frontend that converts raw audio into **mel-like features**, making the sequential data compatible with my transformer core.",
+      "error": null,
+      "latency": 0.008607864379882812,
+      "class": 4656
+    }
+  ]
+}

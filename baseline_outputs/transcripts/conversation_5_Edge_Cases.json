@@ -1,0 +1,35 @@
+{
+  "conversation_id": 5,
+  "category": "Edge Cases",
+  "timestamp": "2025-12-23T13:44:01.907867",
+  "turns": [
+    {
+      "turn": 1,
+      "user": "asdfghjkl",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 2,
+      "user": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 3,
+      "user": "!@#$%^&*()",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    }
+  ],
+  "issues": [
+    "Turn 1: Response error",
+    "Turn 2: Response error",
+    "Turn 2: Identical response to previous turn",
+    "Turn 3: Response error",
+    "Turn 3: Identical response to previous turn"
+  ]
+}

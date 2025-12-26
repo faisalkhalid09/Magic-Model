@@ -1,0 +1,18 @@
+Baseline Training Started: 2025-12-23 13:21:47.051734
+Command: C:\Users\faisa\miniconda3\python.exe magic_trainer.py --run-training --magic_cfg magic_config.yaml --run_cfg baseline_train_config.json
+============================================================
+
+Traceback (most recent call last):
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 2474, in main
+    rc = runner_main(args.magic_cfg, args.run_cfg)
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 2296, in runner_main
+    mm = __import__("modeling_magic")
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\modeling_magic.py", line 34, in <module>
+    import geocoder
+ModuleNotFoundError: No module named 'geocoder'
+Runner (modular) starting...
+[Watcher] Starting log directory watcher: ./logs
+[Runner] Loaded tabular dataset: X.shape=(11010, 1) y.shape=(11010,)
+[Runner][ERROR] Failed to import modeling_magic:  No module named 'geocoder'
+[Watcher] Exiting watcher thread.
+[Runner] Restored original black_box=False to magic_config.yaml.

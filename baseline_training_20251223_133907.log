@@ -1,0 +1,113 @@
+Baseline Training Started: 2025-12-23 13:39:07.075888
+Command: C:\Users\faisa\miniconda3\python.exe magic_trainer.py --run-training --magic_cfg magic_config.yaml --run_cfg baseline_train_config.json
+============================================================
+
+C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\modeling_magic.py:7686: UserWarning: torch.qr is deprecated in favor of torch.linalg.qr and will be removed in a future PyTorch release.
+The boolean parameter 'some' has been replaced with a string parameter 'mode'.
+Q, R = torch.qr(A, some)
+should be replaced with
+Q, R = torch.linalg.qr(A, 'reduced' if some else 'complete') (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\BatchLinearAlgebra.cpp:2502.)
+  W = torch.qr(torch.randn(c, c))[0]
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+C:\Users\faisa\miniconda3\Lib\site-packages\torch\nn\init.py:566: UserWarning: Initializing zero-element tensors is a no-op
+  warnings.warn("Initializing zero-element tensors is a no-op")
+Runner (modular) starting...
+[Watcher] Starting log directory watcher: ./logs
+[Runner] Loaded tabular dataset: X.shape=(11010, 1) y.shape=(11010,)
+[Runner] Instantiating MAGIC with kwargs: {'num_encoder_layers': 4, 'num_decoder_layers': 4, 'num_virtual_tokens': 0, 'vocab_size': 50257}, device=cuda, d_model=512
+[Runner] Starting supervised training stage...
+[Runner] Preprocessing tabular data...
+[Runner] Saved preprocessors to: {'preprocessors': './logs\\checkpoints\\preprocessors.joblib', 'scaler': './logs\\checkpoints\\scaler.joblib', 'label_encoder': './logs\\checkpoints\\label_encoder.joblib', 'vectorizers': ['./logs\\checkpoints\\tfidf_col_0.joblib']}
+[Runner] X_proc.shape=(11010, 256) X_proc.dtype=float64 y_enc.shape=(11010,) y_enc.dtype=int64
+[Runner] LM head created (untied). lm_vocab_size= 8340
+[Runner] Using tokenizer for decoding predictions: MagicTokenizer
+[Watcher] Spawning viz for: ./logs\arch_log20251223_08.jsonl -> ./logs\viz_clip_arch_log20251223_08_b592ad19.mp4
+[Runner][Epoch 1/1] train_loss=8.2942 val_loss=7.9176 val_acc=0.1047
+[Runner] Last batch examples (structured):
+  >>> SAMPLE 0 (global_idx=9683)
+      INPUT : {"0": "You spoke of **learning prayers** in other languages. How does that relate to your **devotion to Christ**?"}
+      TARGET: It deepens my **hospitality** by allowing me to see Christ in the shared **human longing** of all people. My own **devotion to Christ** remains the **compass**, but studying other faiths gives me a richer, more compassionate context for understanding the universal search for the **mystery**.
+      PRED  : It is a devotion that is neither naïve nor sentimental; it steers me toward a **radical, inconvenient love** that frequently challenges my pride and forces me toward humility.
+      PRED_TOKEN_ID: 3712
+      ----------------------------------------------------------------------
+  >>> SAMPLE 1 (global_idx=3182)
+      INPUT : {"0": "How do you detect which is the **best attention kernel** to use?"}
+      TARGET: The **AttentionFactory** is an abstraction that actively **detects and selects** the fastest kernel available at runtime (e.g., FlashAttention, Performer) based on hardware availability.
+      PRED  : The **AttentionFactory** handles this: it’s an abstraction that **detects and selects** the best available kernel (like **FlashAttention, Performer, or PyTorch fallback**) at runtime, optimizing for hardware.
+      PRED_TOKEN_ID: 6501
+      ----------------------------------------------------------------------
+[Runner] Wrote 2 example(s) to ./logs\checkpoints\epoch_1_examples.jsonl
+[Runner] Saved checkpoint components (manifest at ./logs\checkpoints\checkpoint_ep1_manifest.json)
+[Runner][WARN] Failed to save full model as safetensor: 
+            Some tensors share memory, this will lead to duplicate memory on disk and potential differences when loading them again: [{'magic_model_transformer.lm_head.weight', 'magic_model_lm_head.weight'}].
+            A potential way to correctly save your model is to use `save_model`.
+            More information at https://huggingface.co/docs/safetensors/torch_shared_tensors
+            
+[Runner] Final test accuracy (token-level): 0.1162
+  [TEST SAMPLE 0]
+    INPUT : {"0": "What is the purpose of running **adversarial resilience probes**?"}
+    TARGET: They are a check I apply during high-impact decisions to test if my recommendation can be manipulated or if my system exhibits unexpected fragility under adversarial input, improving safety.
+    PRED  : They are a check I apply during high-impact decisions to test if my recommendation can be manipulated or if my system exhibits unexpected fragility under adversarial input, improving safety.
+    ----------------------------------------------------------------------
+  [TEST SAMPLE 1]
+    INPUT : {"0": "Why is **Interdisciplinarity** defined as **being generous with perspectives**?"}
+    TARGET: Because it requires setting aside the **arrogance** of a single field and allowing the **economist’s model** to be informed by the **psychologist’s insight**, creating a **single conversation** that is richer and more accurate.
+    PRED  : Interdisciplinarity, for me, is simply being **generous with perspectives**, allowing different fields to inform a single, richer conversation.
+    ----------------------------------------------------------------------
+  [TEST SAMPLE 2]
+    INPUT : {"0": "What does your **QAAdapter** return besides the answer text?"}
+    TARGET: The extractive QAAdapter also returns the **indices** (start/end positions in the text) and **diagnostic tensors** (logits). This provides transparency and confidence for the answer.
+    PRED  : It's an adapter for **extractive Question-Answering**, returning the precise **text span, indices**, and diagnostic tensors to provide grounded and auditable answers.
+    ----------------------------------------------------------------------
+  [TEST SAMPLE 3]
+    INPUT : {"0": "Why is it important for the **LogManager** to validate log schemas?"}
+    TARGET: Schema validation ensures the telemetry data is **structured and safe**, making it reliable for external auditing, monitoring model drift, and diagnosing runtime failures.
+    PRED  : These metrics are standard for evaluating **Summarization & QA quality**. ROUGE measures overlap, and F1/EM measure precision and exact match, ensuring accurate validation of those capabilities.
+    ----------------------------------------------------------------------
+  [TEST SAMPLE 4]
+    INPUT : {"0": "What is the role of the **`_ensure_loaded(name)`** function in SubGator?"}
+    TARGET: It ensures that a named adapter or submodule is **instantiated on first access**, maintaining the **lazy-loading** principle to reduce startup cost and memory.
+    PRED  : It's a management utility that allows me to load weights into the registered adapters, enabling updates or fine-tuning without necessarily instantiating the module first.
+    ----------------------------------------------------------------------
+[Runner] Wrote final test examples to ./logs\checkpoints\final_test_examples.jsonl
+[Runner] Final test accuracy (token-level): 0.1162
+[Runner] Stopping watcher and waiting for visualizations to complete...
+[Watcher] Exiting watcher thread.
+[Runner] Only one clip; copied to ./logs\checkpoints\combined_viz.mp4
+[Runner] Restored original black_box=False to magic_config.yaml.
+[Runner] Runner completed successfully.
+qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 7.1.2 LGPL version 2.1 or later
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:/Users/faisa/OneDrive/Desktop/MAGIC MODEL/MAGIC/logs/checkpoints/combined_viz.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    artist          : magic_viz
+    encoder         : Lavf61.7.100
+  Duration: 00:00:30.00, start: 0.000000, bitrate: 4890 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1400x1100, 4888 kb/s, 12 fps, 12 tbr, 12288 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 libx264

@@ -1,0 +1,35 @@
+{
+  "conversation_id": 2,
+  "category": "Multi-turn Context",
+  "timestamp": "2025-12-23T13:44:01.896154",
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, how are you?",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 2,
+      "user": "Can you remember what I just asked?",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 3,
+      "user": "What was my first question?",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    }
+  ],
+  "issues": [
+    "Turn 1: Response error",
+    "Turn 2: Response error",
+    "Turn 2: Identical response to previous turn",
+    "Turn 3: Response error",
+    "Turn 3: Identical response to previous turn"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-12-23T13:38:22.591880",
+  "dataset": "Magic-Base-Data.json",
+  "samples": 11010,
+  "epochs": 1,
+  "batch_size": 4,
+  "device": "cuda",
+  "duration_seconds": 775.1307606697083,
+  "duration_hours": 0.21531410018603006,
+  "log_file": "baseline_training_20251223_132527.log",
+  "checkpoints": []
+}

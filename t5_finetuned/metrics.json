@@ -1,0 +1,8 @@
+{
+  "train_loss": 2.6822880923363472,
+  "eval_loss": 2.0100696086883545,
+  "train_samples": 9909,
+  "val_samples": 1101,
+  "epochs": 5,
+  "model": "t5-small"
+}

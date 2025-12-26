@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Model files (too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+
+# Training outputs
+magic_competition_outputs/
+magic_outputs/
+logs/
+checkpoints/
+runs/
+wandb/
+
+# Data files (if large)
+*.json.gz
+*.csv.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep these files
+!Magic-Base-Data.json
+!requirements.txt

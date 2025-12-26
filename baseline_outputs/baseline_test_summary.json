@@ -1,0 +1,21 @@
+{
+  "test_date": "2025-12-23T13:44:01.911749",
+  "model_path": "baseline_outputs\\model_ep1.pt",
+  "total_conversations": 5,
+  "total_turns": 15,
+  "avg_latency": 0.0,
+  "issues_detected": {
+    "hallucinations": 0,
+    "inconsistencies": 0,
+    "memory_failures": 0,
+    "response_errors": 15,
+    "identical_responses": 10
+  },
+  "transcripts": [
+    "baseline_outputs\\transcripts\\conversation_1_Simple_Q&A.json",
+    "baseline_outputs\\transcripts\\conversation_2_Multi-turn_Context.json",
+    "baseline_outputs\\transcripts\\conversation_3_Logical_Reasoning.json",
+    "baseline_outputs\\transcripts\\conversation_4_Memory_Retention.json",
+    "baseline_outputs\\transcripts\\conversation_5_Edge_Cases.json"
+  ]
+}

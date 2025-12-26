@@ -1,0 +1,17 @@
+Baseline Training Started: 2025-12-23 13:18:36.781560
+Command: C:\Users\faisa\miniconda3\python.exe magic_trainer.py --run-training --magic_cfg magic_config.yaml --run_cfg baseline_train_config.json
+============================================================
+
+Traceback (most recent call last):
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 43, in <module>
+    from PyQt6.QtWidgets import (
+    ...<2 lines>...
+    )
+ModuleNotFoundError: No module named 'PyQt6'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 50, in <module>
+    raise RuntimeError("PyQt6 is required for the GUI. Install with `pip install PyQt6`.") from e
+RuntimeError: PyQt6 is required for the GUI. Install with `pip install PyQt6`.

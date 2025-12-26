@@ -1,0 +1,20 @@
+{
+    "dataset": {
+        "type": "local",
+        "path": "combined_training_data.json"
+    },
+    "training": {
+        "epochs": 10,
+        "batch_size": 4,
+        "gradient_accumulation_steps": 4,
+        "save_freq": 1,
+        "device": "cuda",
+        "dry_run": false,
+        "use_supplementary": true,
+        "early_stopping": true,
+        "early_stopping_patience": 3
+    },
+    "magiccfg_path": "improved_config.yaml",
+    "output_dir": "improved_outputs",
+    "experiment_name": "step5_improved_training"
+}

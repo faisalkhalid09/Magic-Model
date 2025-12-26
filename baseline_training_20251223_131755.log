@@ -1,0 +1,8 @@
+Baseline Training Started: 2025-12-23 13:17:55.900615
+Command: C:\Users\faisa\miniconda3\python.exe magic_trainer.py --run-training --magic_cfg magic_config.yaml --run_cfg baseline_train_config.json
+============================================================
+
+Traceback (most recent call last):
+  File "C:\Users\faisa\OneDrive\Desktop\MAGIC MODEL\MAGIC\magic_trainer.py", line 39, in <module>
+    from sklearn.preprocessing import StandardScaler
+ModuleNotFoundError: No module named 'sklearn'

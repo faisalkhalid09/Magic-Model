@@ -1,0 +1,12 @@
+{
+  "embed_model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "num_samples": 17010,
+  "num_classes": 13519,
+  "input_keys": [
+    "input"
+  ],
+  "output_keys": [
+    "output"
+  ]
+}

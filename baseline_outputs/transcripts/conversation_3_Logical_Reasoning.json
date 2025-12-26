@@ -1,0 +1,35 @@
+{
+  "conversation_id": 3,
+  "category": "Logical Reasoning",
+  "timestamp": "2025-12-23T13:44:01.900193",
+  "turns": [
+    {
+      "turn": 1,
+      "user": "What is 2 + 2?",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 2,
+      "user": "If I have 5 apples and give away 2, how many do I have left?",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    },
+    {
+      "turn": 3,
+      "user": "Explain why the sky is blue",
+      "assistant": "<ERROR: mat1 and mat2 shapes cannot be multiplied (1x4 and 256x512)>",
+      "latency_seconds": 0,
+      "token_id": -1
+    }
+  ],
+  "issues": [
+    "Turn 1: Response error",
+    "Turn 2: Response error",
+    "Turn 2: Identical response to previous turn",
+    "Turn 3: Response error",
+    "Turn 3: Identical response to previous turn"
+  ]
+}

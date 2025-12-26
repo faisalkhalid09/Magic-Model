@@ -1,0 +1,14 @@
+{
+    "dataset": {
+        "type": "local",
+        "path": "Magic-Base-Data.json"
+    },
+    "training": {
+        "epochs": 1,
+        "batch_size": 4,
+        "save_freq": 1,
+        "device": "cuda",
+        "dry_run": false
+    },
+    "magiccfg_path": "magic_config.yaml"
+}
